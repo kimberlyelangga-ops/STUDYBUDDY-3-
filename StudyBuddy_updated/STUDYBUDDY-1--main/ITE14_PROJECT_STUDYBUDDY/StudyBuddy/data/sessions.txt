@@ -1,0 +1,25 @@
+# ID|subject|topic|priority|daysLeft|duration
+105|Data Structures|Hash Tables|5|2|90
+101|Data Structures|Sorting Algos|4|4|60
+108|Calculus|Integration|3|7|120
+102|Programming|C Pointers|5|1|75
+106|Discrete Math|Graph Theory|4|3|60
+103|Physics|Kinematics|2|10|45
+107|Data Structures|Binary Search|5|2|60
+104|English|Technical Essay|2|14|90
+109|Programming|Linked Lists|4|5|75
+117|Calculus|Derivatives|4|6|90
+112|Physics|Newton Laws|3|8|60
+124|English|Oral Report|3|4|45
+110|Data Structures|Heap Sort|4|3|60
+121|Discrete Math|Logic Proofs|5|5|90
+115|Programming|File Handling|3|9|60
+111|Data Structures|Merge Sort|5|3|75
+119|Physics|Work and Energy|2|12|75
+123|Calculus|Limits|2|11|45
+113|Discrete Math|Set Theory|2|13|30
+118|Programming|Recursion|5|2|90
+116|Data Structures|Big-O Analysis|4|6|45
+122|English|Research Paper|4|15|120
+114|Calculus|Series|3|10|105
+120|Data Structures|Quick Sort|4|4|60

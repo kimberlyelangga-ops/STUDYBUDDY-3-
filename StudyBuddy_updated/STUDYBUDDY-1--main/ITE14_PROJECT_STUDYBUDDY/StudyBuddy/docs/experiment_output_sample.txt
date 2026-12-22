@@ -1,0 +1,175 @@
+# Sample output of: ./StudyBuddy --bench
+# Generated on 2026-12-18 in a Linux sandbox (gcc 13). Comparison counts are reproducible; times depend on your computer, so re-run it on the machine you will present from.
+
+
+=== SORTING SCALING EXPERIMENT (key = ID, record = 96 bytes) ===
+Same data for every algorithm; random IDs may repeat.
+
+--- Input: RANDOM ---
+Time (ms per sort)
+  n      | Insertion    | Merge (rec)  | Merge (iter) | Heap         | Quick (last) | Quick (med3)
+  500    | 0.347        | 0.043        | 0.048        | 0.078        | 0.038        | 0.041       
+  1000   | 1.283        | 0.110        | 0.105        | 0.177        | 0.105        | 0.108       
+  2000   | 4.869        | 0.328        | 0.265        | 0.413        | 0.246        | 0.281       
+  4000   | 19.764       | 0.672        | 0.531        | 1.005        | 0.488        | 0.564       
+  8000   | 78.850       | 1.434        | 1.239        | 2.169        | 1.192        | 1.196       
+Comparisons
+  n      | Insertion    | Merge (rec)  | Merge (iter) | Heap         | Quick (last) | Quick (med3)
+  500    | 66587        | 3858         | 3862         | 7433         | 5103         | 4779        
+  1000   | 248239       | 8714         | 8731         | 16898        | 11049        | 10599       
+  2000   | 1012304      | 19416        | 19429        | 37693        | 23262        | 23156       
+  4000   | 4038992      | 42796        | 42875        | 83441        | 53191        | 53503       
+  8000   | 16127552     | 93645        | 93761        | 182783       | 116460       | 109248      
+Comparison growth when n doubles (about 4.0 means n^2, about 2.1 means n log n, 2.0 means n)
+  n      | Insertion    | Merge (rec)  | Merge (iter) | Heap         | Quick (last) | Quick (med3)
+  1000   | x3.73        | x2.26        | x2.26        | x2.27        | x2.17        | x2.22       
+  2000   | x4.08        | x2.23        | x2.23        | x2.23        | x2.11        | x2.18       
+  4000   | x3.99        | x2.20        | x2.21        | x2.21        | x2.29        | x2.31       
+  8000   | x3.99        | x2.19        | x2.19        | x2.19        | x2.19        | x2.04       
+
+--- Input: ALREADY SORTED ---
+Time (ms per sort)
+  n      | Insertion    | Merge (rec)  | Merge (iter) | Heap         | Quick (last) | Quick (med3)
+  500    | 0.005        | 0.029        | 0.033        | 0.079        | 0.309        | 0.018       
+  1000   | 0.010        | 0.062        | 0.073        | 0.177        | 1.238        | 0.040       
+  2000   | 0.007        | 0.148        | 0.172        | 0.365        | 4.990        | 0.093       
+  4000   | 0.018        | 0.304        | 0.315        | 0.822        | 19.890       | 0.163       
+  8000   | 0.063        | 0.790        | 0.810        | 1.853        | 81.442       | 0.367       
+Comparisons
+  n      | Insertion    | Merge (rec)  | Merge (iter) | Heap         | Quick (last) | Quick (med3)
+  500    | 499          | 2272         | 2276         | 7756         | 124750       | 4230        
+  1000   | 999          | 5044         | 5052         | 17583        | 499500       | 9451        
+  2000   | 1999         | 11088        | 11104        | 39159        | 1999000      | 20892       
+  4000   | 3999         | 24176        | 24208        | 86576        | 7998000      | 45773       
+  8000   | 7999         | 52352        | 52416        | 189377       | 31996000     | 99534       
+Comparison growth when n doubles (about 4.0 means n^2, about 2.1 means n log n, 2.0 means n)
+  n      | Insertion    | Merge (rec)  | Merge (iter) | Heap         | Quick (last) | Quick (med3)
+  1000   | x2.00        | x2.22        | x2.22        | x2.27        | x4.00        | x2.23       
+  2000   | x2.00        | x2.20        | x2.20        | x2.23        | x4.00        | x2.21       
+  4000   | x2.00        | x2.18        | x2.18        | x2.21        | x4.00        | x2.19       
+  8000   | x2.00        | x2.17        | x2.17        | x2.19        | x4.00        | x2.17       
+
+--- Input: REVERSE SORTED ---
+Time (ms per sort)
+  n      | Insertion    | Merge (rec)  | Merge (iter) | Heap         | Quick (last) | Quick (med3)
+  500    | 0.581        | 0.029        | 0.034        | 0.065        | 0.295        | 0.044       
+  1000   | 2.432        | 0.063        | 0.073        | 0.157        | 1.215        | 0.103       
+  2000   | 9.722        | 0.233        | 0.161        | 0.358        | 4.793        | 0.224       
+  4000   | 39.674       | 0.324        | 0.367        | 0.792        | 19.674       | 0.489       
+  8000   | 157.570      | 0.629        | 0.798        | 1.935        | 77.370       | 1.180       
+Comparisons
+  n      | Insertion    | Merge (rec)  | Merge (iter) | Heap         | Quick (last) | Quick (med3)
+  500    | 124750       | 2216         | 2216         | 7010         | 124750       | 6643        
+  1000   | 499500       | 4932         | 4932         | 15965        | 499500       | 15558       
+  2000   | 1999000      | 10864        | 10864        | 35964        | 1999000      | 35580       
+  4000   | 7998000      | 23728        | 23728        | 80151        | 7998000      | 80697       
+  8000   | 31996000     | 51456        | 51456        | 176057       | 31996000     | 180668      
+Comparison growth when n doubles (about 4.0 means n^2, about 2.1 means n log n, 2.0 means n)
+  n      | Insertion    | Merge (rec)  | Merge (iter) | Heap         | Quick (last) | Quick (med3)
+  1000   | x4.00        | x2.23        | x2.23        | x2.28        | x4.00        | x2.34       
+  2000   | x4.00        | x2.20        | x2.20        | x2.25        | x4.00        | x2.29       
+  4000   | x4.00        | x2.18        | x2.18        | x2.23        | x4.00        | x2.27       
+  8000   | x4.00        | x2.17        | x2.17        | x2.20        | x4.00        | x2.24       
+
+Verification: every output was correctly sorted.
+Reading the tables:
+  Insertion: Theta(n^2) on random and reversed input, Omega(n) when already sorted.
+  Merge and Heap: Theta(n log n) on every input. Merge recursive and iterative
+    do almost the same work; the iterative one just avoids the O(log n) call stack.
+  Quick (last pivot): O(n log n) on random input but Theta(n^2) on sorted or reversed
+    input. Median-of-three removes that worst case for these inputs.
+
+=== SEARCH SCALING EXPERIMENT (2000 lookups per size: half hits, half misses) ===
+Array is sorted by ID (IDs are 1, 4, 7, ...); hash table has one bucket per record.
+
+n = 1000   (hash build: 0.03 ms, load factor 1.00)
+  Method             | Avg comparisons      | us / lookup  | Hits found
+  -------------------------------------------------------------------------
+  Linear             | 748.13               | 0.7679       | 1000/1000
+  Binary (iter)      | 9.48                 | 0.0832       | 1000/1000
+  Binary (recursive) | 9.48                 | 0.0880       | 1000/1000
+  Hash (chaining)    | 1.00                 | 0.0057       | 1000/1000
+  Unsorted data: sorting first pays off from about 21 lookups (cost model).
+
+n = 10000   (hash build: 0.27 ms, load factor 1.00)
+  Method             | Avg comparisons      | us / lookup  | Hits found
+  -------------------------------------------------------------------------
+  Linear             | 7426.73              | 8.0547       | 1000/1000
+  Binary (iter)      | 12.87                | 0.1214       | 1000/1000
+  Binary (recursive) | 12.87                | 0.1258       | 1000/1000
+  Hash (chaining)    | 1.00                 | 0.0061       | 1000/1000
+  Unsorted data: sorting first pays off from about 27 lookups (cost model).
+
+n = 100000   (hash build: 6.15 ms, load factor 1.00)
+  Method             | Avg comparisons      | us / lookup  | Hits found
+  -------------------------------------------------------------------------
+  Linear             | 75166.53             | 272.1100     | 1000/1000
+  Binary (iter)      | 16.22                | 0.1603       | 1000/1000
+  Binary (recursive) | 16.22                | 0.1756       | 1000/1000
+  Hash (chaining)    | 1.00                 | 0.0066       | 1000/1000
+  Unsorted data: sorting first pays off from about 34 lookups (cost model).
+
+Expected: linear ~ 0.75n comparisons for this mix; binary <= floor(log2 n)+1;
+hash ~ 1 + a/2 on hits and ~ a on misses (a = load factor). Iterative and recursive
+binary search make identical comparisons; recursion only costs O(log n) stack frames.
+
+=== HASH TABLE EXPERIMENT (separate chaining, h(k) = k mod buckets) ===
+
+A) Load factor sweep (2000 random keys; measured vs theory)
+  a      | Buckets  | Collisions | Max chain | Empty %  | Hit probes | Theory   | Miss probes | Theory
+  0.25   | 8000     | 214        | 4         | 77.7     | 1.12       | 1.12     | 0.25       | 0.25
+  0.50   | 4000     | 414        | 5         | 60.4     | 1.25       | 1.25     | 0.51       | 0.50
+  0.75   | 2667     | 598        | 6         | 47.4     | 1.38       | 1.37     | 0.75       | 0.75
+  1.00   | 2000     | 721        | 6         | 36.0     | 1.49       | 1.50     | 1.00       | 1.00
+  2.00   | 1000     | 1117       | 8         | 11.7     | 1.98       | 2.00     | 2.00       | 2.00
+  4.00   | 500      | 1510       | 10        | 2.0      | 3.01       | 3.00     | 4.00       | 4.00
+  8.00   | 250      | 1751       | 18        | 0.4      | 4.97       | 5.00     | 8.00       | 8.00
+  Average cost stays O(1) while a is a constant, and grows linearly with a.
+  The worst case (every key in one bucket) is O(n) per operation.
+
+B) Key pattern vs table size (1000 keys, load factor about 1)
+  Keys                         | Buckets  | Empty buckets | Max chain | Hit probes
+  multiples of 100             | 1000     | 990           | 100       | 50.50
+  multiples of 100 (prime)     | 1009     | 9             | 1         | 1.00
+  sequential 0..999            | 1000     | 0             | 1         | 1.00
+  Keys that share a factor with the bucket count pile into few buckets;
+  a prime bucket count spreads them out.
+
+C) Rehash: 2000 keys in a table that is too small
+  State                    | Buckets  | a     | Max chain | Hit probes
+  before rehash            | 101      | 19.80 | 33        | 10.94
+  after rehash to 2003     | 2003     | 1.00  | 6         | 1.48
+
+=== STUDY-TIME ALLOCATION: GREEDY vs DIVIDE-AND-CONQUER vs DP ===
+Value of a session = (priority*10 / (1+daysLeft)) * hours. Whole sessions only.
+
+A) Your 24 sessions with different time budgets
+  Minutes | Greedy(prio) | Greedy(dens) | Optimal   | Gap prio % | Gap dens % | D&C calls    | D&C = optimal?
+  60      | 16.67        | 16.67        | 16.67     | 0.0        | 0.0        | 108          | yes
+  120     | 35.54        | 35.75        | 35.75     | 0.6        | 0.0        | 826          | yes
+  180     | 56.25        | 56.25        | 56.25     | 0.0        | 0.0        | 4546         | yes
+  240     | 72.92        | 72.92        | 72.92     | 0.0        | 0.0        | 19533        | yes
+  300     | 88.54        | 88.54        | 88.54     | 0.0        | 0.0        | 68164        | yes
+  360     | 102.20       | 102.42       | 102.42    | 0.2        | 0.0        | 200440       | yes
+  420     | 114.26       | 114.26       | 114.26    | 0.0        | 0.0        | 509035       | yes
+  480     | 126.04       | 124.26       | 126.04    | 0.0        | 1.4        | 1136561      | yes
+  540     | 136.04       | 134.26       | 136.04    | 0.0        | 1.3        | 2263286      | yes
+  600     | 146.04       | 146.04       | 146.04    | 0.0        | 0.0        | 4066563      | yes
+  Not optimal: Greedy(prio) 2 of 10 budgets, Greedy(dens) 2 of 10 budgets.
+
+B) 500 random instances (12 sessions each, budget 100-500 min)
+  Strategy           | Suboptimal (of 500)  | Avg gap when worse %   | Worst gap %
+  Greedy (priority)  | 407                  | 21.6                   | 86.8
+  Greedy (density)   | 169                  | 2.8                    | 35.2
+  Divide-and-Conquer matched the optimum in 500 of 500 instances (it is exact).
+
+C) Cost of being exact (budget 600 min)
+  n     | D&C calls      | D&C ms     | DP operations | DP ms
+  10    | 2047           | 0.01       | 5491         | 0.013
+  15    | 58200          | 0.34       | 8099         | 0.017
+  20    | 956267         | 5.49       | 10744        | 0.022
+  25    | 6461608        | 35.05      | 13288        | 0.027
+  100   | not run        | -          | 53140        | 0.089
+  1000  | not run        | -          | 533661       | 0.812
+  D&C calls grow by about 2x per extra session (O(2^n)); DP is O(n * budget).
+  Greedy is Theta(n log n) (the sort) but only exact when no better combination exists.
